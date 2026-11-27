@@ -40,8 +40,8 @@
 
 **О структуре проекта:**
 
-* [images]() - директория в которой храняться изображения;
-* [plotly]() - директория с диаграммами;
+* [images](https://github.com/barakuda12345/HeadhunterVacancyAnalysis/tree/master/images) - директория в которой храняться изображения;
+* [plotly](https://github.com/barakuda12345/HeadhunterVacancyAnalysis/tree/master/plotly) - директория с диаграммами;
 * [project_002_headhunter_vacancies_analysis.ipynb](https://github.com/barakuda12345/HeadhunterVacancyAnalysis/blob/master/project_002_headhunter_vacancy_analysis.ipynb) - jupiter-ноутбук в котором содержится основной код проекта.
 
 ## Описание данных.
